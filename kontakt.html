@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="da">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Kontakt Mathilde Gejl om kreative projekter, idéer og samarbejder.">
+  <meta name="theme-color" content="#551b1b">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Kontakt — Mathilde Gejl">
+  <meta property="og:description" content="Kontakt Mathilde Gejl om kreative projekter, idéer og samarbejder.">
+  <title>Kontakt — Mathilde Gejl | Multimediedesigner</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Boldonse&family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/contact.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body class="contact-page">
+  <a class="skip-link" href="#main">Gå til indhold</a>
+
+  <header class="site-header" id="toppen">
+    <div class="container header-inner">
+      <a class="brand" href="index.html#toppen" aria-label="Mathilde Gejl — til forsiden">
+        <img src="assets/icons/logo.svg" alt="Mathilde Gejl">
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Åbn menu">
+        <img src="assets/icons/burger-menu.svg" alt="" width="32" height="24">
+      </button>
+
+      <nav class="primary-navigation" id="primary-navigation" aria-label="Hovednavigation">
+        <a class="menu-brand" href="index.html#toppen" aria-label="Mathilde Gejl — til forsiden">
+          <img src="assets/icons/logo.svg" alt="">
+        </a>
+        <button class="menu-close" type="button" aria-label="Luk menu">
+          <span class="menu-icon menu-icon--pink" aria-hidden="true"></span>
+        </button>
+        <a href="projects/index.html">Projekter</a>
+        <a href="om-mig.html">Om mig</a>
+        <a class="button button--image button--header" href="#kontaktoplysninger" aria-label="Kontakt mig" aria-current="page">
+          <img src="assets/icons/contact-me.svg" alt="">
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="contact-main" id="main">
+    <div class="contact-art contact-art--desktop" aria-hidden="true">
+      <img class="contact-art__desktop-main" src="assets/contact/line-desktop-main.svg" alt="">
+    </div>
+    <div class="contact-art contact-art--mobile" aria-hidden="true">
+      <img class="contact-art__mobile-top" src="assets/contact/line-mobile-top.svg" alt="">
+      <span class="contact-art__mobile-side-wrap">
+        <img src="assets/contact/line-mobile-side.svg" alt="">
+      </span>
+    </div>
+
+    <section class="contact-layout contact-container" aria-labelledby="contact-page-title">
+      <div class="contact-copy">
+        <h1 class="contact-page-title" id="contact-page-title">LAD OS SKABE<br class="contact-title-break"> NOGET SAMMEN!</h1>
+
+        <div class="contact-intro">
+          <p>Har du et spændende projekt, en kreativ idé eller en praktikplads, hvor der er plads til en krøllet hjerne?</p>
+          <p>Jeg er altid nysgerrig på nye muligheder, kreative udfordringer og samarbejder, hvor jeg kan bringe mine kompetencer i spil og samtidig lære noget nyt.</p>
+          <p>Du er mere end velkommen til at kontakte mig – jeg glæder mig til at høre fra dig!</p>
+        </div>
+
+        <ul class="contact-methods" id="kontaktoplysninger" aria-label="Kontaktoplysninger">
+          <li class="contact-method">
+            <picture class="contact-method__icon" aria-hidden="true">
+              <source media="(max-width: 760px)" srcset="assets/contact/icon-email.svg">
+              <img src="assets/contact/icon-email-desktop.svg" alt="">
+            </picture>
+            <span class="contact-visually-hidden">E-mail (placeholder): </span>
+            <span class="contact-method__value"><span class="contact-desktop-value">eksempel@mail.dk</span><span class="contact-mobile-value">mag027@edu.zealannd.dk</span></span>
+          </li>
+          <li class="contact-method">
+            <picture class="contact-method__icon" aria-hidden="true">
+              <source media="(max-width: 760px)" srcset="assets/contact/icon-phone.svg">
+              <img src="assets/contact/icon-phone-desktop.svg" alt="">
+            </picture>
+            <span class="contact-visually-hidden">Telefon (placeholder): </span>
+            <span class="contact-method__value">+45 12 34 56 78</span>
+          </li>
+          <li class="contact-method">
+            <picture class="contact-method__icon" aria-hidden="true">
+              <source media="(max-width: 760px)" srcset="assets/contact/icon-linkedin.svg">
+              <img src="assets/contact/icon-linkedin-desktop.svg" alt="">
+            </picture>
+            <span class="contact-visually-hidden">LinkedIn (placeholder): </span>
+            <span class="contact-method__value"><span class="contact-desktop-value">her står mit navn</span><span class="contact-mobile-value">Mathilde Gejl</span></span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="contact-media-column">
+        <figure class="contact-map">
+          <img src="assets/contact/map.png" alt="Kort over Nykøbing Falster" width="358" height="526">
+        </figure>
+        <address class="contact-location">
+          <picture class="contact-location__icon" aria-hidden="true">
+            <source media="(max-width: 760px)" srcset="assets/contact/icon-pin.svg">
+            <img src="assets/contact/icon-pin-desktop.svg" alt="">
+          </picture>
+          <span>Baseret i Nykøbing Falster</span>
+        </address>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer section-shell contact-footer" id="kontakt" aria-label="Kontakt og sociale medier">
+    <div class="contact-footer-art contact-footer-art--desktop" aria-hidden="true">
+      <img src="assets/contact/line-desktop-footer.svg" alt="">
+    </div>
+    <div class="contact-footer-art contact-footer-art--mobile" aria-hidden="true">
+      <img class="contact-footer-art__pink" src="assets/contact/line-mobile-main.svg" alt="">
+    </div>
+    <div class="container footer-content contact-footer-content">
+      <h2 class="section-title contact-footer-title--mobile">Skal vi skabe noget sammen?</h2>
+      <a class="button button--contact contact-mail-button" href="#kontaktoplysninger">
+        <span class="contact-desktop-value">Send mig en mail</span>
+        <span class="contact-mobile-value">Kontakt mig</span>
+        <picture class="contact-mail-button__icon" aria-hidden="true">
+          <source media="(max-width: 760px)" srcset="assets/contact/icon-mail-cta-mobile.svg">
+          <img src="assets/contact/icon-mail-cta-desktop.svg" alt="">
+        </picture>
+      </a>
+      <img class="footer-social-icons contact-social-icons" src="assets/icons/socialmedia.svg" alt="" aria-hidden="true" width="472" height="87">
+    </div>
+  </footer>
+</body>
+</html>
