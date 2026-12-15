@@ -16,7 +16,7 @@
   <link rel="stylesheet" href="../css/project-detail.css">
   <script src="../js/script.js" defer></script>
 </head>
-<body class="project-detail-page">
+<body class="project-detail-page project-detail-page--homie">
   <a class="skip-link" href="#main">Gå til indhold</a>
   <div class="detail-page-shell">
     <div class="detail-art" aria-hidden="true">
@@ -43,8 +43,13 @@
         <h1 class="detail-title">Homie</h1>
         <p class="detail-categories">Contentproduktion - videoredigering - formidling</p>
       </header>
-      <section class="detail-hero" aria-label="Projektmedie og projektinformation">
-        <figure class="detail-main-media"><img src="../assets/icons/homie-thumbnail.png" alt="Visuelle elementer fra Homies appkoncept og videoer" width="1200" height="675"></figure>
+      <section class="detail-hero detail-hero--homie" aria-label="Projektmedie og projektinformation">
+        <figure class="detail-main-media detail-main-media--portrait">
+          <video controls preload="none" playsinline poster="../assets/videos/homie-poster.png" aria-label="Homie-videoen">
+            <source src="../assets/videos/how%20to%20handle%20komprimeret.mp4" type="video/mp4">
+            Din browser understøtter ikke videoelementet.
+          </video>
+        </figure>
         <dl class="detail-facts">
           <div><dt>Projekttype</dt><dd>Studieprojekt – Multimediedesign</dd></div>
           <div><dt>Min rolle</dt><dd>Videoproduktion og videoredigering</dd></div>
