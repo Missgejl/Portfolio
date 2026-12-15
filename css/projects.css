@@ -40,6 +40,10 @@
   display: none;
 }
 
+.project-overview-page .listing-line-mobile-footer-wrap {
+  display: none;
+}
+
 .project-overview-page .project-overview-intro,
 .project-overview-page .project-listing,
 .project-overview-page .project-overview-footer {
@@ -350,14 +354,10 @@
     padding-bottom: 0;
   }
 
-  .project-overview-page .overview-card:nth-child(1) { margin-bottom: -13px; }
-  .project-overview-page .overview-card:nth-child(2) { margin-bottom: 10px; }
-  .project-overview-page .overview-card:nth-child(3) { margin-bottom: 2px; }
-  .project-overview-page .overview-card:nth-child(4) { margin-bottom: 1px; }
-  .project-overview-page .overview-card:nth-child(5) { margin-bottom: -2px; }
-
   .project-overview-page .overview-card-image {
+    height: auto;
     aspect-ratio: 279 / 181;
+    object-fit: contain;
   }
 
   .project-overview-page .overview-card-caption {
@@ -384,8 +384,8 @@
   }
 
   .project-overview-page .listing-line--mobile-pink {
-    top: auto;
-    bottom: 0;
+    top: -12px;
+    bottom: auto;
     left: 50%;
     display: block;
     width: min(100vw, 435px);
@@ -416,7 +416,27 @@
 
   .project-overview-page .listing-line--desktop-footer { display: none; }
 
-  .project-overview-page .listing-line--mobile-footer { display: none; }
+  .project-overview-page .listing-line-mobile-footer-wrap {
+    position: absolute;
+    z-index: 0;
+    top: 0;
+    left: 0;
+    display: block;
+    width: 100%;
+    height: 70vw;
+    overflow: clip;
+    pointer-events: none;
+  }
+
+  .project-overview-page .listing-line--mobile-footer {
+    top: -3.3vw;
+    left: -6.8vw;
+    display: block;
+    width: 44.3vw;
+    height: 96.7vw;
+    transform: rotate(90deg);
+    transform-origin: center;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
