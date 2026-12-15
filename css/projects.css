@@ -244,15 +244,28 @@
 @media (max-width: 900px) {
   .project-overview-page .project-overview-lead { height: auto; }
 
+  .project-overview-page .project-filters {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+  }
+
   .project-overview-page .project-overview-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     row-gap: 48px;
   }
 
+  .project-overview-page .overview-card-image {
+    height: auto;
+    aspect-ratio: 424 / 248;
+    object-fit: contain;
+  }
+
   .project-overview-page .overview-card-title { font-size: 32px; }
   .project-overview-page .overview-card-category { font-size: 16px; }
   .project-overview-page .project-filters { gap: 12px; }
-  .project-overview-page .project-filter { font-size: 15px; }
+  .project-overview-page .project-filter { width: auto; min-width: max-content; flex: 0 1 auto; font-size: 15px; white-space: nowrap; }
 }
 
 @media (max-width: 620px) {
@@ -263,7 +276,8 @@
   }
 
   .project-overview-page #page-title {
-    height: 45px;
+    min-height: 45px;
+    height: auto;
     font-size: 24px;
     line-height: 1.2;
   }
@@ -272,13 +286,16 @@
     max-width: 350px;
     height: auto;
     margin-top: 0;
-    font-size: 12px;
-    line-height: 14px;
+    font-size: 14px;
+    line-height: 1.25;
   }
 
   .project-overview-page .project-filters {
-    height: 18px;
-    gap: clamp(4px, 3.56vw, 14px);
+    display: flex;
+    height: auto;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
     margin-top: 4px;
   }
 
@@ -286,13 +303,17 @@
     position: relative;
     z-index: 2;
     min-height: 44px;
+    width: auto;
+    min-width: max-content;
+    flex: 0 1 auto;
     align-self: center;
     padding: 0;
     border: 0;
     background: transparent;
     color: var(--color-blush);
-    font-size: clamp(7px, 1.9vw, 7.5px);
-    line-height: 1;
+    font-size: 14px;
+    line-height: 1.2;
+    white-space: nowrap;
   }
 
   .project-overview-page .project-filter:hover,
@@ -302,16 +323,17 @@
   }
 
   .project-overview-page .project-filter span {
-    width: 100%;
-    height: 18px;
+    width: auto;
+    min-width: max-content;
+    min-height: 44px;
     display: flex;
     align-items: center;
     justify-content: center;
-    padding: 1px;
+    padding: 8px 12px;
     border: 1px solid var(--color-pink);
     border-radius: 12px;
-    line-height: 1;
-    white-space: normal;
+    line-height: 1.2;
+    white-space: nowrap;
   }
 
   .project-overview-page .project-filter:hover span,
@@ -341,7 +363,7 @@
 
   .project-overview-page .overview-card-image {
     height: auto;
-    aspect-ratio: 279 / 181;
+    aspect-ratio: 424 / 248;
     object-fit: contain;
   }
 
@@ -415,6 +437,12 @@
     transform: rotate(90deg);
     transform-origin: center;
   }
+}
+
+@media (max-width: 400px) {
+  .project-overview-page #page-title { line-height: 1.3; }
+  .project-overview-page .overview-card-title,
+  .project-overview-page .overview-card-category { line-height: 1.2; }
 }
 
 @media (prefers-reduced-motion: reduce) {
