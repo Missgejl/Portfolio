@@ -10,7 +10,8 @@ function setMenuOpen(isOpen, returnFocus = false) {
   siteHeader.classList.toggle("menu-open", isOpen);
 
   if (isOpen) {
-    navigation.querySelector('a[href="#projekter"]').focus();
+    const firstNavigationLink = navigation.querySelector('a[href="#projekter"], a[href*="projects/index.html"], a[href="index.html#projekter"]');
+    firstNavigationLink?.focus();
   } else if (returnFocus) {
     menuButton.focus();
   }

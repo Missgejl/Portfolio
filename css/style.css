@@ -129,7 +129,8 @@ button { font: inherit; }
 .projects .section-title { font-size: 40px; line-height: 1.55; }
 .projects > .container > .section-title { margin-bottom: 31px; }
 .project-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
-.project-card { min-width: 0; }
+.project-card { position: relative; min-width: 0; }
+.project-card-link { position: absolute; z-index: 2; inset: 0; }
 .project-image { width: 100%; aspect-ratio: 424 / 238; border: 1px solid var(--color-pink); object-fit: cover; }
 .project-card-footer { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 4px; }
 .project-card h3 { margin: 0; font-size: clamp(24px, 2.8vw, 40px); font-weight: 900; line-height: 1.05; text-transform: uppercase; }
