@@ -222,24 +222,9 @@
   padding-bottom: 28px;
 }
 
-.project-overview-page .listing-divider {
-  display: block;
-  height: auto;
-  pointer-events: none;
-}
-
-.project-overview-page .listing-divider--desktop {
-  width: calc(100% + 20px);
-  margin: 40px 0 0 -10px;
-}
-
-.project-overview-page .listing-divider--mobile {
-  display: none;
-}
-
 .project-overview-page .project-overview-footer {
   overflow: visible;
-  margin-top: 14px;
+  margin-top: 54px;
   padding-top: 26px;
 }
 
@@ -402,16 +387,9 @@
     clip-path: inset(0);
   }
 
-  .project-overview-page .listing-divider--desktop { display: none; }
-
-  .project-overview-page .listing-divider--mobile {
-    width: 100%;
-    margin-top: 16px;
-  }
-
   .project-overview-page .project-overview-footer {
-    margin-top: 14px;
-    padding: 0 0 12px;
+    margin-top: 30px;
+    padding: 18px 0 12px;
   }
 
   .project-overview-page .listing-line--desktop-footer { display: none; }

@@ -11,7 +11,7 @@
   position: relative;
   isolation: isolate;
   overflow: clip;
-  padding-top: 3px;
+  padding-top: 23px;
 }
 
 .contact-art {
@@ -147,18 +147,6 @@
   margin-top: 31px;
   padding: 34px 0 58px;
   text-align: center;
-}
-
-.contact-footer::before {
-  position: absolute;
-  top: 0;
-  left: 50%;
-  width: min(calc(100% - var(--page-gutter) * 2), 1320px);
-  height: 1px;
-  background: var(--color-pink);
-  content: "";
-  pointer-events: none;
-  transform: translateX(-50%);
 }
 
 .contact-footer-art {
@@ -334,11 +322,8 @@
 
   .contact-footer {
     margin: 27px 16px 0;
-    padding: 10px 0 48px;
-    border-top: 1px solid var(--color-pink);
+    padding: 18px 0 48px;
   }
-
-  .contact-footer::before { display: none; }
 
   .contact-footer-art--desktop { display: none; }
   .contact-footer-art--mobile { display: block; }

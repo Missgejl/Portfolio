@@ -149,6 +149,18 @@ button { font: inherit; }
 .skill-card p { max-width: 390px; margin: 2px auto 0; font-size: clamp(18px, 2vw, 28px); line-height: 1.25; }
 
 .site-footer { overflow: visible; padding: 37px 0 28px; text-align: center; }
+.site-footer::before {
+  position: absolute;
+  z-index: 1;
+  top: 0;
+  left: 50%;
+  width: min(calc(100% - var(--page-gutter) * 2), var(--content-width));
+  height: 1px;
+  background: var(--color-white);
+  content: "";
+  pointer-events: none;
+  transform: translateX(-50%);
+}
 .footer-content { position: relative; z-index: 1; }
 .site-footer .section-title { font-size: clamp(34px, 4.2vw, 56px); }
 .button--contact { width: min(723px, 100%); height: 148px; min-height: 148px; margin-top: 45px; }
@@ -262,7 +274,7 @@ button { font: inherit; }
   .skill-card p { max-width: 170px; margin-top: 1px; font-size: 13.8px; line-height: 1.125; }
   .skill-card:nth-child(1) p { max-width: 141px; }
   .skill-card:nth-child(2) p { max-width: 165px; }
-  .site-footer { padding: 0 0 12px; }
+  .site-footer { padding: 18px 0 12px; }
   .site-footer .section-title { width: 100%; max-width: none; margin-inline: auto; font-size: clamp(14px, calc(5.55vw - 2.1px), 19.735px); line-height: 1.18; white-space: nowrap; }
   .button--contact { width: min(212px, 65vw); min-width: 0; height: 42px; min-height: 42px; margin-top: 24px; }
   .footer-social-icons { width: clamp(150px, 54vw, 212px); margin-top: 14px; }

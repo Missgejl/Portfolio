@@ -30,7 +30,6 @@
 .about-divider--journey-start { margin-bottom: 12px; }
 .about-divider--journey-list { width: calc(100% + 45px); margin: 0 0 16px -37px; }
 .about-divider--tools-start { width: calc(100% + 45px); margin: 0 0 20px -26px; }
-.about-divider--footer { width: calc(100% + 45px); margin: 48px 0 0 -26px; }
 .about-section-title { margin: 0; font-family: var(--font-display); font-size: clamp(46px, 4.58vw, 65.9px); font-weight: 400; line-height: 1.73; text-align: center; text-transform: uppercase; }
 .about-journey .about-section-title { margin-bottom: 12px; }
 .about-divider--journey-list { margin-bottom: 16px; }
@@ -102,18 +101,15 @@
   .about-tools-grid picture { width: min(10vw, 39.1px); height: auto; }
   .about-tools-grid span { font-size: clamp(6.7px, 2.18vw, 8.57px); line-height: 1.1; white-space: nowrap; }
   .about-journey::before,
-  .about-tools::before,
-  .about-tools::after { display: block; width: min(calc(100% - 32px), 361px); height: 1px; margin-inline: auto; background-position: center; background-repeat: no-repeat; background-size: 100% auto; content: ""; }
+  .about-tools::before { display: block; width: min(calc(100% - 32px), 361px); height: 1px; margin-inline: auto; background-position: center; background-repeat: no-repeat; background-size: 100% auto; content: ""; }
   .about-journey::before { margin-bottom: 0; background-image: url("../assets/about/divider-mobile-1.svg"); }
   .about-tools::before { margin-bottom: 0; background-image: url("../assets/about/divider-mobile-2.svg"); }
-  .about-tools::after { margin: 14px auto; background-image: url("../assets/about/divider-mobile-3.svg"); }
   .about-divider--journey-start,
   .about-divider--journey-list,
   .about-divider--tools-start,
-  .about-divider--footer { display: none; }
   .about-journey-art { overflow: visible; }
   .about-art__mobile-side { top: -34px; left: calc(50% + 4px - 187.08px); width: 374.16px; transform: rotate(90.36deg); transform-origin: center; }
   .about-timeline-rail source { display: none; }
-  .about-tools { padding-bottom: 0; }
-  .about-page .site-footer { padding-top: 4px; }
+  .about-tools { padding-bottom: 14px; }
+  .about-page .site-footer { padding-top: 18px; }
 }
