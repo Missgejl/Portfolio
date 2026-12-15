@@ -13,6 +13,7 @@
 .project-detail-page .detail-hero { position: relative; z-index: 1; display: grid; grid-template-columns: minmax(0, 1fr) 300px; align-items: start; gap: 32px; margin-top: 10px; }
 .project-detail-page .detail-main-media { min-width: 0; margin: 0; }
 .project-detail-page .detail-main-media img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: contain; object-position: center; }
+.project-detail-page .detail-main-media video { display: block; width: 100%; max-width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: contain; object-position: center; }
 .project-detail-page .detail-facts { display: grid; gap: 18px; margin: 0; padding-top: 8px; }
 .project-detail-page .detail-facts div { padding-bottom: 12px; border-bottom: 1px solid var(--color-pink); }
 .project-detail-page .detail-facts dt { margin-bottom: 5px; font-size: 16px; font-weight: 800; text-transform: uppercase; }
