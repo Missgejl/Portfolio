@@ -277,6 +277,11 @@ button { font: inherit; }
 }
 
 @media (max-width: 620px) {
+  /* The mobile artwork on these two pages intentionally reaches past the content edge.
+     Clip the viewport scroll area without changing the artwork's placement. */
+  html:has(body.home-page),
+  html:has(body.project-overview-page) { overflow-x: clip; }
+
   /* Keep decorative curves away from mobile text and controls. */
   .mobile-art-top, .mobile-art-projects, .mobile-art-skills { display: none; }
 }
