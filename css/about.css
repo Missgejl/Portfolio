@@ -127,33 +127,33 @@
   .about-title, .about-section-title { line-height: 1.3; }
 }
 
-/* Keep the long timeline curve out of the copy column. */
-.about-art__journey { display: none; }
+/* Keep decorative curves away from headings and timeline copy. */
+.about-journey-art .about-art__journey { display: none; }
 
 @media (max-width: 900px) {
-  .about-art__desktop { display: none; }
+  .about-intro-art .about-art__desktop,
+  .about-journey-art .about-art__desktop { display: none; }
 }
 
 @media (max-width: 620px) {
-  .about-art__mobile-main, .about-art__mobile-side { display: none; }
-}
-.about-page-shell::after {
-  position: absolute;
-  z-index: 0;
-  top: clamp(150px, 24vh, 300px);
-  right: calc(-1 * min(28vw, 400px) + 22px);
-  width: min(28vw, 400px);
-  aspect-ratio: 1754.88 / 2006.08;
-  background: url("../assets/about/line-desktop-pink-journey.svg") center / 100% 100% no-repeat;
-  clip-path: inset(5% 0);
-  content: "";
-  pointer-events: none;
-}
+  .about-intro-art .about-art__main { display: none; }
 
-@media (max-width: 620px) {
-  .about-page-shell::after {
-    top: 22%;
-    right: calc(-92vw + 8px);
-    width: 92vw;
+  .about-journey-art .about-art__mobile-side {
+    top: 120px;
+    left: calc(100% - 8px);
+    display: block;
+    width: 374.16px;
+    max-width: none;
+    clip-path: inset(5% 0);
+    transform: none;
   }
+}
+@media (max-width: 620px) {
+  .about-intro-art img[src*="line-mobile-main.svg"] { display: none !important; }
+}
+@media (max-width: 620px) {
+  .about-page-shell .about-intro-art,
+  .about-page-shell .about-journey-art,
+  .about-page-shell::before,
+  .about-page-shell::after { display: none !important; }
 }
