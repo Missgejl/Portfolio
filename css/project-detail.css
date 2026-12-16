@@ -99,3 +99,57 @@
   .project-detail-page .detail-title,
   .project-detail-page .detail-about h2 { line-height: 1.3; }
 }
+
+/* Keep decorative curves in the margins rather than across project copy. */
+.project-detail-page .detail-section-art__desktop-pale { display: none; }
+
+@media (max-width: 900px) {
+  .project-detail-page .detail-art__desktop-pink { display: none; }
+}
+
+@media (max-width: 620px) {
+  .project-detail-page .detail-art__mobile-main,
+  .project-detail-page .detail-section-art__mobile-side { display: none; }
+}
+.project-detail-page .detail-art__desktop-pink {
+  display: block;
+  top: 100px;
+  right: calc(-1 * min(43.25vw, 624px) + 22px);
+  left: auto;
+  width: min(43.25vw, 624px);
+  clip-path: inset(5% 0);
+}
+
+@media (max-width: 900px) {
+  .project-detail-page .detail-art__desktop-pink { display: none; }
+  .project-detail-page .detail-art__mobile-main {
+    top: 100px;
+    right: calc(-92vw + 8px);
+    left: auto;
+    display: block;
+    width: 92vw;
+    clip-path: inset(5% 0);
+  }
+}
+
+.project-detail-page .detail-section-art__desktop-pale {
+  display: block;
+  top: 100px;
+  right: calc(-1 * min(30vw, 430px));
+  left: auto;
+  width: min(30vw, 430px);
+  clip-path: inset(5% 0);
+}
+
+@media (max-width: 900px) {
+  .project-detail-page .detail-section-art__desktop-pale { display: none; }
+  .project-detail-page .detail-section-art__mobile-side {
+    top: 90px;
+    right: calc(-92vw + 8px);
+    left: auto;
+    display: block;
+    width: 92vw;
+    transform: none;
+    clip-path: inset(5% 0);
+  }
+}

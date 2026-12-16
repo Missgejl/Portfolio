@@ -81,9 +81,10 @@
 @media (max-width: 620px) {
   .about-intro { padding: 0 0 12px; }
   .about-title { display: flex; min-height: 46px; align-items: center; margin: 0; font-size: 24px; line-height: 1; }
-  .about-intro-grid { grid-template-columns: minmax(0, 42.2%) minmax(0, 1fr); align-items: start; gap: 12px; margin: 0; }
-  .about-portrait-frame { aspect-ratio: 152 / 224; }
-  .about-bio { gap: 9px; }
+  .about-intro-grid { grid-template-columns: minmax(0, 1fr); align-items: start; gap: 18px; margin: 0; }
+  .about-portrait-frame { width: min(58%, 210px); justify-self: center; aspect-ratio: 9 / 16; }
+  .about-bio { gap: 20px; }
+  .about-copy-block { display: grid; gap: 6px; }
   .about-copy-block h2 { color: var(--color-blush); font-size: 12px; line-height: 1.2; }
   .about-copy-block p { font-size: 14px; line-height: 1.25; }
 
@@ -124,4 +125,35 @@
 
 @media (max-width: 400px) {
   .about-title, .about-section-title { line-height: 1.3; }
+}
+
+/* Keep the long timeline curve out of the copy column. */
+.about-art__journey { display: none; }
+
+@media (max-width: 900px) {
+  .about-art__desktop { display: none; }
+}
+
+@media (max-width: 620px) {
+  .about-art__mobile-main, .about-art__mobile-side { display: none; }
+}
+.about-page-shell::after {
+  position: absolute;
+  z-index: 0;
+  top: clamp(150px, 24vh, 300px);
+  right: calc(-1 * min(28vw, 400px) + 22px);
+  width: min(28vw, 400px);
+  aspect-ratio: 1754.88 / 2006.08;
+  background: url("../assets/about/line-desktop-pink-journey.svg") center / 100% 100% no-repeat;
+  clip-path: inset(5% 0);
+  content: "";
+  pointer-events: none;
+}
+
+@media (max-width: 620px) {
+  .about-page-shell::after {
+    top: 22%;
+    right: calc(-92vw + 8px);
+    width: 92vw;
+  }
 }

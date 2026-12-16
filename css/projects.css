@@ -451,3 +451,35 @@
     transition: none;
   }
 }
+
+@media (max-width: 620px) {
+  .project-overview-page .listing-line--mobile-side,
+  .project-overview-page .listing-line--mobile-footer { display: none; }
+}
+.project-overview-page .listing-line--desktop-top,
+.project-overview-page .listing-line--desktop-footer { display: none; }
+.project-overview-page .listing-line--desktop-pink { display: none; }
+
+@media (max-width: 620px) {
+  .project-overview-page .listing-line--mobile-pink { display: none; }
+}
+.project-overview-main::after {
+  position: absolute;
+  z-index: 0;
+  top: 18%;
+  right: calc(-1 * min(28vw, 400px) + 22px);
+  width: min(28vw, 400px);
+  aspect-ratio: 1490.01 / 1319;
+  background: url("../assets/icons/projects/listing-lines-desktop-pink.svg") center / 100% 100% no-repeat;
+  clip-path: inset(5% 0);
+  content: "";
+  pointer-events: none;
+}
+
+@media (max-width: 620px) {
+  .project-overview-main::after {
+    top: 14%;
+    right: calc(-92vw + 8px);
+    width: 92vw;
+  }
+}

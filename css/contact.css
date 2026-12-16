@@ -371,3 +371,31 @@
   .contact-page-title,
   .contact-page .contact-footer-title--mobile { line-height: 1.3; }
 }
+
+/* The contact copy and contact details use the full content area. */
+.contact-art__desktop-main { display: none; }
+
+@media (max-width: 760px) {
+  .contact-art--mobile, .contact-footer-art--mobile { display: none; }
+}
+.contact-footer-art--desktop { display: none; }
+.contact-main::after {
+  position: absolute;
+  z-index: 0;
+  top: 18%;
+  right: calc(-1 * min(26vw, 375px) + 22px);
+  width: min(26vw, 375px);
+  aspect-ratio: 789.686 / 1495.73;
+  background: url("../assets/contact/line-desktop-main.svg") center / 100% 100% no-repeat;
+  clip-path: inset(5% 0);
+  content: "";
+  pointer-events: none;
+}
+
+@media (max-width: 760px) {
+  .contact-main::after {
+    top: 12%;
+    right: calc(-92vw + 8px);
+    width: 92vw;
+  }
+}

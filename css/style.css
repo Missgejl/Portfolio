@@ -47,9 +47,6 @@ body {
 .mobile-art-top { top: 21.94%; left: -9.44%; width: 109.45%; }
 .mobile-art-projects { top: -.45%; left: 54.1%; width: 62.18%; clip-path: inset(0 0 5%); transform: rotate(179.42deg); }
 .mobile-art-skills { top: 71.96%; left: -25%; width: 55.54%; transform: rotate(-179.76deg); }
-.mobile-art-divider { height: auto; }
-.mobile-art-divider--skills { top: 60.89%; left: 6.25%; width: 87.5%; }
-.mobile-art-divider--footer { top: calc(88.33% + 38px); left: 3%; width: 91.86%; }
 img { display: block; max-width: 100%; }
 a { color: inherit; }
 button { font: inherit; }
@@ -179,7 +176,7 @@ button { font: inherit; }
   .project-card h3 { font-size: 25px; }
   .project-card p { font-size: 13px; }
   .project-arrow { flex-basis: 34px; }
-  .art-divider--projects, .mobile-art-divider--skills { display: none; }
+  .art-divider--projects { display: none; }
   .projects { padding-bottom: 0; }
   .projects::after { display: block; width: min(calc(100% - var(--page-gutter) * 2), 1365px); height: 1px; margin: 24px auto 0; background: url("../assets/icons/line-home-divider-skills.svg") center / 100% 1px no-repeat; content: ""; }
   .skills { padding-top: 0; }
@@ -269,4 +266,23 @@ button { font: inherit; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition-duration: .01ms !important; }
+}
+
+@media (max-width: 620px) {
+  /* Keep decorative curves away from mobile text and controls. */
+  .mobile-art-top, .mobile-art-projects, .mobile-art-skills { display: none; }
+}
+@media (max-width: 620px) {
+  .mobile-art::before {
+    position: absolute;
+    z-index: 0;
+    top: 28%;
+    right: calc(-92vw + 8px);
+    width: 92vw;
+    aspect-ratio: 179.647 / 451.348;
+    background: url("../assets/icons/lines-home-mobile-competencies.svg") center / 100% 100% no-repeat;
+    clip-path: inset(6% 0);
+    content: "";
+    pointer-events: none;
+  }
 }
