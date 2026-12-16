@@ -32,7 +32,15 @@ body {
   overflow-y: clip;
 }
 .desktop-art { width: min(100vw, 1440px); aspect-ratio: 1440 / 2147; }
-.mobile-art { display: none; width: 393px; height: 1611px; }
+.mobile-art {
+  display: none;
+  left: 0;
+  width: 100vw;
+  max-width: 100vw;
+  height: 1611px;
+  overflow-x: clip;
+  transform: none;
+}
 .desktop-art img, .mobile-art img { position: absolute; display: block; max-width: none; height: auto; }
 .art-top-right { top: 6%; left: 90%; width: 14%; height: auto !important; transform: none; clip-path: inset(8px 0 0); }
 .art-projects { position: absolute; top: 8%; left: -38.3%; display: flex; width: 128.63%; height: 83.03%; align-items: center; justify-content: center; }
@@ -45,7 +53,7 @@ body {
 }
 .art-divider--skills { top: 78.06%; left: 2.43%; }
 .mobile-art-top { top: 21.94%; left: -9.44%; width: 109.45%; }
-.mobile-art-projects { top: -.45%; left: 54.1%; width: 62.18%; clip-path: inset(0 0 5%); transform: rotate(179.42deg); }
+.mobile-art-projects { top: -.45%; left: 54.1vw; width: 43vw; clip-path: inset(0 0 5%); transform: rotate(179.42deg); }
 .mobile-art-skills { top: 71.96%; left: -25%; width: 55.54%; transform: rotate(-179.76deg); }
 img { display: block; max-width: 100%; }
 a { color: inherit; }
