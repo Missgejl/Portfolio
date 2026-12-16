@@ -85,7 +85,8 @@ Projektudvalget kan ændres undervejs.
 - Brug forståelige fagbegreber.
 
 ## Nuværende projektfase
-Projektet befinder sig i research- og konceptfasen.
+Research, konceptudvikling, visuel identitet og designfasen er afsluttet.
 
-Der må endnu ikke udvikles et færdigt visuelt website.
-Opret kun grundlæggende projektstruktur, indtil andet aftales.
+Projektet befinder sig nu i den afsluttende udviklingsfase med fokus på visuelle finjusteringer, responsivt design, digital tilgængelighed, funktionalitet, test og fejlrettelser.
+
+Der må foretages ændringer i eksisterende HTML-, CSS- og JavaScript-filer efter brugerens konkrete instruktioner. Alle øvrige krav og retningslinjer i denne fil gælder fortsat.
