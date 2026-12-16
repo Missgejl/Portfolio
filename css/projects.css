@@ -483,3 +483,46 @@
     width: 92vw;
   }
 }
+
+/* Use the project page side gutters for two separate organic curves. */
+.project-overview-main::before,
+.project-overview-main::after {
+  position: absolute;
+  z-index: 0;
+  top: clamp(180px, 24vh, 360px);
+  width: min(28vw, 400px);
+  height: auto;
+  aspect-ratio: 624.194 / 915.851;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  clip-path: inset(5% 0);
+  content: "";
+  pointer-events: none;
+}
+
+.project-overview-main::before {
+  left: calc(-1 * min(28vw, 400px) + clamp(8px, calc((100vw - 1320px) / 2 - 12px), 280px));
+  background-image: url("../assets/icons/projects/listing-line-desktop-top.svg");
+}
+
+.project-overview-main::after {
+  right: calc(-1 * min(28vw, 400px) + clamp(8px, calc((100vw - 1320px) / 2 - 12px), 280px));
+  background-image: url("../assets/icons/projects/detail-desktop-pink.svg");
+}
+
+@media (max-width: 620px) {
+  .project-overview-main::before,
+  .project-overview-main::after {
+    top: 24%;
+    right: calc(-92vw + 8px);
+    left: auto;
+    width: 92vw;
+    aspect-ratio: 624.194 / 915.851;
+  }
+
+  .project-overview-main::before {
+    right: auto;
+    left: calc(-92vw + 8px);
+  }
+}
