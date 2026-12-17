@@ -50,20 +50,20 @@
   <div class="about-page-shell">
     <header class="site-header" id="toppen">
       <div class="container header-inner">
-        <a class="brand" href="index.html#toppen" aria-label="Mathilde Gejl – til forsiden">
+        <a class="brand" href="index.html#toppen" aria-label="Gå til forsiden">
           <img src="assets/icons/logo.svg" alt="Mathilde Gejl" width="385" height="65">
         </a>
         <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Åbn menu">
           <img src="assets/icons/burger-menu.svg" alt="" width="32" height="24">
         </button>
         <nav class="primary-navigation" id="primary-navigation" aria-label="Hovednavigation">
-          <a class="menu-brand" href="index.html#toppen" aria-label="Mathilde Gejl – til forsiden">
+          <a class="menu-brand" href="index.html#toppen" aria-label="Gå til forsiden">
             <img src="assets/icons/logo.svg" alt="" width="385" height="65">
           </a>
           <button class="menu-close" type="button" aria-label="Luk menu">
             <span class="menu-icon menu-icon--pink" aria-hidden="true"></span>
           </button>
-          <a href="projects/index.html">Projekter</a>
+        <a href="projects/index.html">Projekter</a>
           <a href="om-mig.html" aria-current="page">Om mig</a>
           <a class="button button--image button--header" href="kontakt.html" aria-label="Kontakt mig">
             <img src="assets/icons/contact-me.svg" alt="">
@@ -73,12 +73,11 @@
     </header>
 
     <main id="main">
+      <div class="organic-lines" aria-hidden="true">
+        <img class="organic-lines__curve organic-lines__curve--left" src="assets/decorations/edge-organic-c.svg" alt="">
+        <img class="organic-lines__curve organic-lines__curve--right" src="assets/decorations/edge-organic-a.svg" alt="">
+      </div>
       <section class="about-intro" aria-labelledby="about-title">
-        <div class="about-intro-art" aria-hidden="true">
-          <img class="about-art__desktop about-art__top" src="assets/about/line-desktop-blush-top.svg" alt="">
-          <img class="about-art__desktop about-art__side" src="assets/about/line-desktop-blush-side.svg" alt="">
-          <img class="about-art__mobile about-art__main" src="assets/about/line-mobile-main.svg" alt="">
-        </div>
         <div class="container about-intro-container">
           <h1 class="about-title" id="about-title">Hvem er jeg?</h1>
           <div class="about-intro-grid">
@@ -100,10 +99,6 @@
       </section>
 
       <section class="about-journey" aria-labelledby="journey-title">
-        <div class="about-journey-art" aria-hidden="true">
-          <img class="about-art__desktop about-art__journey" src="assets/about/line-desktop-pink-journey.svg" alt="">
-          <img class="about-art__mobile about-art__mobile-side" src="assets/about/line-mobile-side.svg" alt="">
-        </div>
         <div class="container about-journey-content">
           <img class="about-divider about-divider--journey-start" src="assets/about/divider-desktop-blush.svg" alt="" aria-hidden="true">
           <h2 class="about-section-title" id="journey-title">Min kreative rejse</h2>
@@ -194,6 +189,9 @@
       </div>
     </footer>
   </div>
+  <button class="back-to-top" type="button" aria-label="Til toppen" hidden>
+    <img src="assets/icons/cta-arrow.svg" alt="" aria-hidden="true" width="49" height="51">
+  </button>
 </body>
 </html>
 

@@ -43,16 +43,12 @@
 <body class="project-detail-page">
   <a class="skip-link" href="#main">Gå til indhold</a>
   <div class="detail-page-shell">
-    <div class="detail-art" aria-hidden="true">
-      <img class="detail-art__desktop-pink" src="../assets/icons/projects/detail-desktop-pink.svg" alt="">
-      <img class="detail-art__mobile-main" src="../assets/icons/projects/detail-mobile-main.svg" alt="">
-    </div>
   <header class="site-header" id="toppen">
     <div class="container header-inner">
-      <a class="brand" href="../index.html#toppen" aria-label="Mathilde Gejl — til forsiden"><img src="../assets/icons/logo.svg" alt="Mathilde Gejl" width="385" height="65"></a>
+      <a class="brand" href="../index.html#toppen" aria-label="Gå til forsiden"><img src="../assets/icons/logo.svg" alt="Mathilde Gejl" width="385" height="65"></a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Åbn menu"><img src="../assets/icons/burger-menu.svg" alt="" width="32" height="24"></button>
       <nav class="primary-navigation" id="primary-navigation" aria-label="Hovednavigation">
-        <a class="menu-brand" href="../index.html#toppen" aria-label="Mathilde Gejl — til forsiden"><img src="../assets/icons/logo.svg" alt="" width="385" height="65"></a>
+        <a class="menu-brand" href="../index.html#toppen" aria-label="Gå til forsiden"><img src="../assets/icons/logo.svg" alt="" width="385" height="65"></a>
         <button class="menu-close" type="button" aria-label="Luk menu"><span class="menu-icon menu-icon--pink" aria-hidden="true"></span></button>
         <a href="index.html#projekter">Projekter</a>
         <a href="../om-mig.html">Om mig</a>
@@ -61,6 +57,10 @@
     </div>
   </header>
   <main id="main">
+    <div class="organic-lines" aria-hidden="true">
+      <img class="organic-lines__curve organic-lines__curve--left" src="../assets/decorations/edge-organic-c.svg" alt="">
+      <img class="organic-lines__curve organic-lines__curve--right" src="../assets/decorations/edge-organic-b.svg" alt="">
+    </div>
     <div class="detail-content">
       <a class="detail-back" href="index.html">Tilbage til projekter</a>
       <header class="detail-heading">
@@ -68,7 +68,7 @@
         <p class="detail-categories">Webdesign - branding - visuel identitet</p>
       </header>
       <section class="detail-hero" aria-label="Projektmedie og projektinformation">
-        <figure class="detail-main-media"><img src="../assets/icons/nykøbink-thumbnail.png" alt="Forsiden af NykøbINK Studios website" width="1200" height="675"></figure>
+        <figure class="detail-main-media"><img src="../assets/icons/nykøbink-thumbnail.png" alt="Forsiden af NykøbINK Studios website" width="1200" height="675" data-lightbox-src="../assets/images/nykoebink-full.png" data-lightbox-scrollable="true"></figure>
         <dl class="detail-facts">
           <div><dt>Projekttype</dt><dd>Studieprojekt – Multimediedesign</dd></div>
           <div><dt>Min rolle</dt><dd>Visuelt design og webudvikling</dd></div>
@@ -76,8 +76,6 @@
         </dl>
       </section>
       <section class="detail-about" aria-labelledby="about-title">
-        <img class="detail-section-art detail-section-art__desktop-pale" src="../assets/icons/projects/detail-desktop-pale.svg" alt="">
-        <img class="detail-section-art detail-section-art__mobile-side" src="../assets/icons/projects/detail-mobile-side.svg" alt="">
         <div class="detail-about-inner">
           <div>
             <h2 id="about-title">Bag om projektet</h2>
@@ -86,7 +84,7 @@
             <p>Jeg arbejdede med farver, typografi, layout og brugeroplevelse for at skabe en sammenhængende visuel identitet, der kombinerer tatoveringskulturens rå udtryk med en overskuelig og brugervenlig hjemmeside.</p>
             <p>Gennem projektet styrkede jeg mine kompetencer inden for branding, webdesign og målgruppeforståelse. Jeg fik samtidig erfaring med at omsætte et visuelt koncept fra Figma til en funktionel hjemmeside og blev klogere på, hvordan design og kode spiller sammen.</p></div>
           </div>
-          <figure class="detail-support"><img src="../assets/icons/projects/nykoebink-process.png" alt="Storyboard og visuel planlægning for NykøbINK Studio" width="1200" height="800" loading="lazy"></figure>
+          <figure class="detail-support"><img src="../assets/images/nykoebink-process.png" alt="To mobildesigns af NykøbINKs hjemmeside med synligt kolonnegrid" width="852" height="832" loading="lazy"></figure>
         </div>
       </section>
       <nav class="detail-pager" aria-label="Flere projekter">
@@ -103,6 +101,9 @@
     </div>
   </footer>
   </div>
+  <button class="back-to-top" type="button" aria-label="Til toppen" hidden>
+    <img src="../assets/icons/cta-arrow.svg" alt="" aria-hidden="true" width="49" height="51">
+  </button>
 </body>
 </html>
 

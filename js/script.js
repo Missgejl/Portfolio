@@ -10,7 +10,7 @@ function setMenuOpen(isOpen, returnFocus = false) {
   siteHeader.classList.toggle("menu-open", isOpen);
 
   if (isOpen) {
-    const firstNavigationLink = navigation.querySelector('a[href="#projekter"], a[href*="projects/index.html"], a[href="index.html#projekter"]');
+    const firstNavigationLink = navigation.querySelector('a:not(.menu-brand)');
     firstNavigationLink?.focus();
   } else if (returnFocus) {
     menuButton.focus();
@@ -142,3 +142,108 @@ Promise.all([...lineImages].map(prepareLineImage)).then((results) => {
     resizeFrame = requestAnimationFrame(() => keepLineEndsBeyondViewport(lines));
   });
 });
+
+const backToTopButton = document.querySelector(".back-to-top");
+
+if (backToTopButton) {
+  const updateBackToTopVisibility = () => {
+    backToTopButton.hidden = window.scrollY < 400;
+  };
+
+  window.addEventListener("scroll", updateBackToTopVisibility, { passive: true });
+  updateBackToTopVisibility();
+
+  backToTopButton.addEventListener("click", () => {
+    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    window.scrollTo({ top: 0, behavior: reduceMotion ? "auto" : "smooth" });
+  });
+}
+
+const projectImages = document.querySelectorAll(
+  ".project-detail-page .detail-main-media img, .project-detail-page .detail-support img"
+);
+
+if (projectImages.length) {
+  const lightbox = document.createElement("div");
+  lightbox.className = "image-lightbox";
+  lightbox.setAttribute("role", "dialog");
+  lightbox.setAttribute("aria-modal", "true");
+  lightbox.setAttribute("aria-label", "Billede i stor visning");
+  lightbox.hidden = true;
+  lightbox.innerHTML = `
+    <button class="image-lightbox__close" type="button" aria-label="Luk billedvisning">
+      <span aria-hidden="true">×</span>
+    </button>
+    <img class="image-lightbox__image" alt="">
+  `;
+  document.body.append(lightbox);
+
+  const closeButton = lightbox.querySelector(".image-lightbox__close");
+  const lightboxImage = lightbox.querySelector(".image-lightbox__image");
+  let activeImage = null;
+  let pageScrollY = 0;
+  let previousHtmlOverflow = "";
+  let previousBodyOverflow = "";
+  let backgroundInertStates = [];
+
+  function openLightbox(image) {
+    activeImage = image;
+    lightboxImage.src = image.dataset.lightboxSrc || image.currentSrc || image.src;
+    lightboxImage.alt = image.alt;
+    lightbox.classList.toggle("image-lightbox--scrollable", image.dataset.lightboxScrollable === "true");
+    pageScrollY = window.scrollY;
+    previousHtmlOverflow = document.documentElement.style.overflow;
+    previousBodyOverflow = document.body.style.overflow;
+    backgroundInertStates = [...document.body.children]
+      .filter((element) => element !== lightbox)
+      .map((element) => [element, element.inert]);
+
+    document.documentElement.style.overflow = "hidden";
+    document.body.style.overflow = "hidden";
+    backgroundInertStates.forEach(([element]) => { element.inert = true; });
+    lightbox.hidden = false;
+    closeButton.focus();
+  }
+
+  function closeLightbox() {
+    if (lightbox.hidden) return;
+
+    lightbox.hidden = true;
+    lightboxImage.removeAttribute("src");
+    document.documentElement.style.overflow = previousHtmlOverflow;
+    document.body.style.overflow = previousBodyOverflow;
+    backgroundInertStates.forEach(([element, wasInert]) => { element.inert = wasInert; });
+    window.scrollTo(0, pageScrollY);
+    activeImage?.focus();
+    activeImage = null;
+  }
+
+  projectImages.forEach((image) => {
+    image.classList.add("lightbox-trigger");
+    image.tabIndex = 0;
+    image.setAttribute("role", "button");
+    image.setAttribute("aria-label", `Vis billede i stor visning: ${image.alt}`);
+    image.addEventListener("click", () => openLightbox(image));
+    image.addEventListener("keydown", (event) => {
+      if (event.key === "Enter" || event.key === " ") {
+        event.preventDefault();
+        openLightbox(image);
+      }
+    });
+  });
+
+  closeButton.addEventListener("click", closeLightbox);
+  lightbox.addEventListener("click", (event) => {
+    if (event.target === lightbox) closeLightbox();
+  });
+  lightbox.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") {
+      event.preventDefault();
+      closeLightbox();
+    } else if (event.key === "Tab") {
+      // The close button is the only control inside the lightbox.
+      event.preventDefault();
+      closeButton.focus();
+    }
+  });
+}

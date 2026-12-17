@@ -103,7 +103,7 @@
 
   <header class="site-header" id="toppen">
     <div class="container header-inner">
-      <a class="brand" href="../index.html#toppen" aria-label="Mathilde Gejl — til forsiden">
+      <a class="brand" href="../index.html#toppen" aria-label="Gå til forsiden">
         <img src="../assets/icons/logo.svg" alt="Mathilde Gejl" width="385" height="65">
       </a>
 
@@ -112,7 +112,7 @@
       </button>
 
       <nav class="primary-navigation" id="primary-navigation" aria-label="Hovednavigation">
-        <a class="menu-brand" href="../index.html#toppen" aria-label="Mathilde Gejl — til forsiden">
+        <a class="menu-brand" href="../index.html#toppen" aria-label="Gå til forsiden">
           <img src="../assets/icons/logo.svg" alt="" width="385" height="65">
         </a>
         <button class="menu-close" type="button" aria-label="Luk menu">
@@ -128,8 +128,9 @@
   </header>
 
   <main class="project-overview-main" id="main">
-    <div class="project-overview-art" aria-hidden="true">
-      <img class="listing-line listing-line--desktop-top" src="../assets/icons/projects/listing-line-desktop-top.svg" alt="">
+    <div class="organic-lines" aria-hidden="true">
+      <img class="organic-lines__curve organic-lines__curve--left" src="../assets/decorations/edge-organic-b.svg" alt="">
+      <img class="organic-lines__curve organic-lines__curve--right" src="../assets/decorations/edge-organic-c.svg" alt="">
     </div>
 
     <section class="project-overview-intro" aria-labelledby="page-title">
@@ -151,10 +152,6 @@
     </section>
 
     <section class="project-listing" id="projekter" aria-label="Alle projekter">
-      <div class="project-listing-art" aria-hidden="true">
-        <img class="listing-line listing-line--desktop-pink" src="../assets/icons/projects/listing-lines-desktop-pink.svg" alt="">
-        <img class="listing-line listing-line--mobile-pink" src="../assets/icons/projects/listing-line-mobile-main.svg" alt="">
-      </div>
       <div class="container project-grid-wrap">
         <div class="project-overview-grid" id="project-grid">
           <article class="overview-card" data-categories="video">
@@ -188,7 +185,6 @@
           </article>
 
           <article class="overview-card overview-card--inficeret" data-categories="video">
-            <img class="listing-line listing-line--mobile-side" src="../assets/icons/projects/listing-line-mobile-side.svg" alt="" aria-hidden="true">
             <a class="overview-card-link" href="inficeret.html">
               <img class="overview-card-image overview-card-image--inficeret" src="../assets/icons/projects/inficeret-thumbnail.png" alt="Grafisk thumbnail til musikvideoprojektet Inficeret" width="424" height="248" loading="lazy">
               <span class="overview-card-caption">
@@ -224,10 +220,6 @@
   </main>
 
   <footer class="site-footer section-shell project-overview-footer" id="kontakt" aria-labelledby="contact-title">
-    <img class="listing-line listing-line--desktop-footer" src="../assets/icons/projects/listing-line-desktop-footer.svg" alt="" aria-hidden="true">
-    <span class="listing-line-mobile-footer-wrap" aria-hidden="true">
-      <img class="listing-line listing-line--mobile-footer" src="../assets/icons/projects/listing-line-mobile-footer.svg" alt="">
-    </span>
     <div class="container footer-content">
       <h2 class="section-title" id="contact-title">Skal vi skabe noget sammen?</h2>
       <a class="button button--image button--contact" href="../kontakt.html" aria-label="Kontakt mig">
@@ -236,5 +228,8 @@
       <img class="footer-social-icons" src="../assets/icons/socialmedia.svg" alt="Facebook, Instagram, LinkedIn og YouTube" width="472" height="87" loading="lazy">
     </div>
   </footer>
+  <button class="back-to-top" type="button" aria-label="Til toppen" hidden>
+    <img src="../assets/icons/cta-arrow.svg" alt="" aria-hidden="true" width="49" height="51">
+  </button>
 </body>
 </html>

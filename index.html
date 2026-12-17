@@ -38,20 +38,11 @@
 <body class="home-page">
   <a class="skip-link" href="#main">Gå til indhold</a>
   <div class="desktop-art" aria-hidden="true">
-    <img class="art-top-right" src="assets/icons/line-home-top-right.svg" alt="">
-    <div class="art-projects">
-      <img src="assets/icons/line-home-projects.svg" alt="">
-    </div>
     <img class="art-divider art-divider--projects" src="assets/icons/line-home-divider-skills.svg" alt="">
-  </div>
-  <div class="mobile-art" aria-hidden="true">
-    <img class="mobile-art-top" src="assets/icons/lines-home-mobile-top.svg" alt="">
-    <img class="mobile-art-projects" src="assets/icons/lines-home-mobile-projects.svg" alt="">
-    <img class="mobile-art-skills" src="assets/icons/lines-home-mobile-competencies.svg" alt="">
   </div>
   <header class="site-header" id="toppen">
     <div class="container header-inner">
-      <a class="brand" href="#toppen" aria-label="Mathilde Gejl — til toppen">
+      <a class="brand" href="#toppen" aria-label="Gå til forsiden">
         <img src="assets/icons/logo.svg" alt="Mathilde Gejl" width="385" height="65">
       </a>
 
@@ -60,7 +51,7 @@
       </button>
 
       <nav class="primary-navigation" id="primary-navigation" aria-label="Hovednavigation">
-        <a class="menu-brand" href="#toppen" aria-label="Mathilde Gejl — til toppen">
+        <a class="menu-brand" href="#toppen" aria-label="Gå til forsiden">
           <img src="assets/icons/logo.svg" alt="" width="385" height="65">
         </a>
         <button class="menu-close" type="button" aria-label="Luk menu">
@@ -76,6 +67,10 @@
   </header>
 
   <main id="main">
+    <div class="organic-lines" aria-hidden="true">
+      <img class="organic-lines__curve organic-lines__curve--left" src="assets/decorations/edge-organic-a.svg" alt="">
+      <img class="organic-lines__curve organic-lines__curve--right" src="assets/decorations/edge-organic-b.svg" alt="">
+    </div>
     <section class="hero section-shell" aria-labelledby="hero-title">
       <div class="container hero-content">
         <h1 class="display-title" id="hero-title">Krøllet hjerne.<br><span>Skarpe idéer.</span></h1>
@@ -148,12 +143,14 @@
   </main>
 
   <footer class="site-footer section-shell" id="kontakt" aria-labelledby="contact-title">
-    <img class="art-footer" src="assets/icons/line-home-footer-light.svg" alt="" aria-hidden="true">
     <div class="container footer-content">
       <h2 class="section-title" id="contact-title">Skal vi skabe noget sammen?</h2>
       <a class="button button--image button--contact" href="kontakt.html" aria-label="Kontakt mig"><img src="assets/icons/contact-me.svg" alt=""></a>
       <img class="footer-social-icons" src="assets/icons/socialmedia.svg" alt="" aria-hidden="true">
     </div>
   </footer>
+  <button class="back-to-top" type="button" aria-label="Til toppen" hidden>
+    <img src="assets/icons/cta-arrow.svg" alt="" aria-hidden="true" width="49" height="51">
+  </button>
 </body>
 </html>

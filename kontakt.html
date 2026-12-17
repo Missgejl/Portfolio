@@ -23,7 +23,7 @@
 
   <header class="site-header" id="toppen">
     <div class="container header-inner">
-      <a class="brand" href="index.html#toppen" aria-label="Mathilde Gejl — til forsiden">
+      <a class="brand" href="index.html#toppen" aria-label="Gå til forsiden">
         <img src="assets/icons/logo.svg" alt="Mathilde Gejl" width="385" height="65">
       </a>
 
@@ -32,7 +32,7 @@
       </button>
 
       <nav class="primary-navigation" id="primary-navigation" aria-label="Hovednavigation">
-        <a class="menu-brand" href="index.html#toppen" aria-label="Mathilde Gejl — til forsiden">
+        <a class="menu-brand" href="index.html#toppen" aria-label="Gå til forsiden">
           <img src="assets/icons/logo.svg" alt="" width="385" height="65">
         </a>
         <button class="menu-close" type="button" aria-label="Luk menu">
@@ -48,14 +48,9 @@
   </header>
 
   <main class="contact-main" id="main">
-    <div class="contact-art contact-art--desktop" aria-hidden="true">
-      <img class="contact-art__desktop-main" src="assets/contact/line-desktop-main.svg" alt="">
-    </div>
-    <div class="contact-art contact-art--mobile" aria-hidden="true">
-      <img class="contact-art__mobile-top" src="assets/contact/line-mobile-top.svg" alt="">
-      <span class="contact-art__mobile-side-wrap">
-        <img src="assets/contact/line-mobile-side.svg" alt="">
-      </span>
+    <div class="organic-lines" aria-hidden="true">
+      <img class="organic-lines__curve organic-lines__curve--left" src="assets/decorations/edge-organic-a.svg" alt="">
+      <img class="organic-lines__curve organic-lines__curve--right" src="assets/decorations/edge-organic-c.svg" alt="">
     </div>
 
     <section class="contact-layout contact-container" aria-labelledby="contact-page-title">
@@ -112,12 +107,6 @@
   </main>
 
   <footer class="site-footer section-shell contact-footer" id="kontakt" aria-label="Kontakt og sociale medier">
-    <div class="contact-footer-art contact-footer-art--desktop" aria-hidden="true">
-      <img src="assets/contact/line-desktop-footer.svg" alt="">
-    </div>
-    <div class="contact-footer-art contact-footer-art--mobile" aria-hidden="true">
-      <img class="contact-footer-art__pink" src="assets/contact/line-mobile-main.svg" alt="">
-    </div>
     <div class="container footer-content contact-footer-content">
       <h2 class="section-title contact-footer-title--mobile">Skal vi skabe noget sammen?</h2>
       <a class="button button--contact contact-mail-button" href="#kontaktoplysninger">
@@ -131,5 +120,8 @@
       <img class="footer-social-icons contact-social-icons" src="assets/icons/socialmedia.svg" alt="" aria-hidden="true" width="472" height="87">
     </div>
   </footer>
+  <button class="back-to-top" type="button" aria-label="Til toppen" hidden>
+    <img src="assets/icons/cta-arrow.svg" alt="" aria-hidden="true" width="49" height="51">
+  </button>
 </body>
 </html>
