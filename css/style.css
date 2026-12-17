@@ -238,7 +238,13 @@ button { font: inherit; }
 
 @media (max-width: 620px) {
   .desktop-art { display: none; }
-  .organic-lines__curve { width: 16px; }
+  .organic-lines { display: none; }
+  .organic-lines__curve {
+    left: calc(16px - 100vw);
+    right: auto;
+    width: 100vw;
+    transform: none;
+  }
   .organic-lines__curve--right { display: none; }
   :root { --page-gutter: 16px; }
   html { scroll-padding-top: 16px; }
